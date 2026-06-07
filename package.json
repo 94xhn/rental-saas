@@ -10,5 +10,13 @@
   "scripts": {
     "db:up": "docker compose up -d postgres",
     "db:down": "docker compose down"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@prisma/client",
+      "@prisma/engines",
+      "prisma",
+      "esbuild"
+    ]
   }
 }
