@@ -1,0 +1,14 @@
+{
+  "name": "rental-saas",
+  "version": "0.0.0",
+  "private": true,
+  "description": "公寓租赁管理 SaaS — 房源/合同/账单/微信小程序全栈闭环",
+  "packageManager": "pnpm@10.33.2",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "db:up": "docker compose up -d postgres",
+    "db:down": "docker compose down"
+  }
+}

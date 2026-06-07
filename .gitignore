@@ -1,0 +1,32 @@
+# deps
+node_modules/
+.pnpm-store/
+
+# build outputs
+dist/
+build/
+.output/
+.turbo/
+# Taro 小程序编译产物
+apps/miniapp/dist/
+
+# env & secrets（绝不进仓库）
+.env
+.env.*
+!.env.example
+*.local
+
+# test / coverage
+coverage/
+.pytest_tmp/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
