@@ -16,7 +16,13 @@
       "@prisma/client",
       "@prisma/engines",
       "prisma",
-      "esbuild"
+      "esbuild",
+      "@tarojs/binding",
+      "@tarojs/cli",
+      "@swc/core",
+      "@parcel/watcher",
+      "core-js",
+      "core-js-pure"
     ]
   }
 }

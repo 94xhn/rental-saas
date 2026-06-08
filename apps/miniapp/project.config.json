@@ -1,0 +1,11 @@
+{
+  "miniprogramRoot": "dist/",
+  "projectname": "rental-miniapp",
+  "description": "公寓租赁租客端",
+  "appid": "touristappid",
+  "setting": {
+    "es6": false,
+    "minified": false
+  },
+  "compileType": "miniprogram"
+}
