@@ -36,11 +36,21 @@ export class LeasesService {
     return this.findOne(lease.id);
   }
 
-  findAll() {
+  findAll(tenantId?: string) {
     return this.prisma.lease.findMany({
-      include: { room: true, tenant: true },
+      where: tenantId ? { tenantId } : undefined,
+      include: { room: { include: { building: true } }, tenant: true, bills: true },
       orderBy: { createdAt: 'desc' },
     });
+  }
+
+  /** 租客在线签约：合同从待签 → 生效，记签约时间 */
+  async sign(id: string) {
+    await this.prisma.lease.update({
+      where: { id },
+      data: { status: 'ACTIVE', signedAt: new Date() },
+    });
+    return this.findOne(id);
   }
 
   async findOne(id: string) {

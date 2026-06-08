@@ -1,4 +1,4 @@
-import { Body, Controller, Get, Param, Post } from '@nestjs/common';
+import { Body, Controller, Get, Param, Post, Query } from '@nestjs/common';
 import { LeasesService } from './leases.service';
 import { CreateLeaseDto } from './dto/create-lease.dto';
 
@@ -12,8 +12,8 @@ export class LeasesController {
   }
 
   @Get()
-  findAll() {
-    return this.leases.findAll();
+  findAll(@Query('tenantId') tenantId?: string) {
+    return this.leases.findAll(tenantId);
   }
 
   @Get(':id')
@@ -25,5 +25,11 @@ export class LeasesController {
   @Post(':id/regenerate-bills')
   regenerate(@Param('id') id: string) {
     return this.leases.regenerateBills(id);
+  }
+
+  /** 租客在线签约 */
+  @Post(':id/sign')
+  sign(@Param('id') id: string) {
+    return this.leases.sign(id);
   }
 }
