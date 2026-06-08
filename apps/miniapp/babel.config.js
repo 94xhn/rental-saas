@@ -1,3 +1,3 @@
 module.exports = {
-  presets: [['taro', { framework: 'react', ts: true, compiler: 'vite' }]],
+  presets: [['taro', { framework: 'react', ts: true }]],
 };

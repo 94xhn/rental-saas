@@ -19,16 +19,19 @@
     "@tarojs/runtime": "^4.1.0",
     "@tarojs/shared": "^4.1.0",
     "@tarojs/taro": "^4.1.0",
+    "@tarojs/webpack5-runner": "^4.2.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@tarojs/cli": "^4.1.0",
-    "@tarojs/vite-runner": "^4.1.0",
+    "@tarojs/webpack5-runner": "^4.1.0",
     "@types/react": "^18.3.0",
-    "@vitejs/plugin-react": "^4.3.4",
     "babel-preset-taro": "^4.1.0",
     "typescript": "^5.7.0",
-    "vite": "^4.5.5"
+    "@babel/core": "^7.24.0",
+    "@babel/preset-env": "^7.24.0",
+    "@babel/preset-react": "^7.24.0",
+    "@babel/preset-typescript": "^7.24.0"
   }
 }

@@ -23,6 +23,9 @@
       "@parcel/watcher",
       "core-js",
       "core-js-pure"
-    ]
+    ],
+    "overrides": {
+      "webpack": "5.91.0"
+    }
   }
 }

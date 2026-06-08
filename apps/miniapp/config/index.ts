@@ -12,7 +12,7 @@ export default defineConfig(async (merge) => {
     defineConstants: {},
     copy: { patterns: [], options: {} },
     framework: 'react',
-    compiler: 'vite',
+    compiler: 'webpack5',
     cache: { enable: false },
     mini: {
       postcss: {
